@@ -7,10 +7,10 @@
 <p align="center"><i>C++ algorithms and data structures used by UFPB teams in ICPC contests.</i></p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/license/GabrielCFormiga/Code-Library?style=flat-square" alt="License">
+  <img src="https://img.shields.io/github/license/campfor/Code-Library?style=flat-square" alt="License">
   <img src="https://img.shields.io/badge/C%2B%2B-17-blue?style=flat-square&logo=cplusplus" alt="C++17">
-  <img src="https://img.shields.io/github/stars/GabrielCFormiga/Code-Library?style=flat-square" alt="Stars">
-  <img src="https://img.shields.io/github/last-commit/GabrielCFormiga/Code-Library?style=flat-square" alt="Last commit">
+  <img src="https://img.shields.io/github/stars/campfor/Code-Library?style=flat-square" alt="Stars">
+  <img src="https://img.shields.io/github/last-commit/campfor/Code-Library?style=flat-square" alt="Last commit">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome">
 </p>
 
